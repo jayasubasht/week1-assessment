@@ -27,3 +27,6 @@ This project demonstrates Python programming, data handling, API integration, da
 3. Finance has the highest average salary of ₹90,000.
 4. Four employees are from Chennai.
 5. NumPy and Pandas were used for salary analysis and performance timing.
+
+## Project Status
+This project is developed using Python and completed as a Week 1 assessment.
