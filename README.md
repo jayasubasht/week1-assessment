@@ -29,4 +29,4 @@ This project demonstrates Python programming, data handling, API integration, da
 5. NumPy and Pandas were used for salary analysis and performance timing.
 
 ## Project Status
-This project is developed using Python and completed as a Week 1 assessment.
+This project demonstrates Python and Data Engineering skills and is completed as a Week 1 assessment.
